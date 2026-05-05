@@ -64,7 +64,7 @@ export default function Home() {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur border border-white/20 rounded-full px-5 py-2 text-sm font-medium mb-8 animate-pulse-slow">
             <Star className="w-4 h-4 text-accent-400 fill-accent-400" />
-            <span className="text-white/90">Empowering Communities Since 2020</span>
+            <span className="text-white/90">Empowering Communities Since 2026</span>
           </div>
 
           <h1 className="text-5xl md:text-7xl font-black leading-tight mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
@@ -106,9 +106,9 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-gradient-to-br from-primary-600 to-primary-800 rounded-3xl p-10 md:p-14 shadow-2xl">
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-10">
-              <StatCounter value="500+" label="Lives Impacted" icon={Users} color="green" />
-              <StatCounter value="50+" label="Volunteers" icon={Heart} color="orange" />
-              <StatCounter value="20+" label="Programs" icon={ShieldCheck} color="blue" />
+              <StatCounter value="50+" label="Lives Impacted" icon={Users} color="green" />
+              <StatCounter value="7+" label="Volunteers" icon={Heart} color="orange" />
+              <StatCounter value="18+" label="Programs in Mind" icon={ShieldCheck} color="blue" />
             </div>
           </div>
         </div>

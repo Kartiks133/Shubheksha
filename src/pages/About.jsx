@@ -89,20 +89,20 @@ export default function About() {
 
             <div className="grid grid-cols-2 gap-4">
               <div className="bg-primary-50 rounded-2xl p-6 flex flex-col items-center text-center">
-                <div className="text-4xl font-black text-primary-600 mb-1" style={{ fontFamily: 'Playfair Display, serif' }}>2020</div>
+                <div className="text-4xl font-black text-primary-600 mb-1" style={{ fontFamily: 'Playfair Display, serif' }}>2026</div>
                 <p className="text-sm text-gray-500">Year Founded</p>
               </div>
               <div className="bg-orange-50 rounded-2xl p-6 flex flex-col items-center text-center">
-                <div className="text-4xl font-black text-accent-600 mb-1" style={{ fontFamily: 'Playfair Display, serif' }}>500+</div>
+                <div className="text-4xl font-black text-accent-600 mb-1" style={{ fontFamily: 'Playfair Display, serif' }}>25+</div>
                 <p className="text-sm text-gray-500">Lives Impacted</p>
               </div>
               <div className="bg-sky-50 rounded-2xl p-6 flex flex-col items-center text-center">
-                <div className="text-4xl font-black text-sky-600 mb-1" style={{ fontFamily: 'Playfair Display, serif' }}>50+</div>
+                <div className="text-4xl font-black text-sky-600 mb-1" style={{ fontFamily: 'Playfair Display, serif' }}>7+</div>
                 <p className="text-sm text-gray-500">Active Volunteers</p>
               </div>
               <div className="bg-teal-50 rounded-2xl p-6 flex flex-col items-center text-center">
-                <div className="text-4xl font-black text-teal-600 mb-1" style={{ fontFamily: 'Playfair Display, serif' }}>20+</div>
-                <p className="text-sm text-gray-500">Programs Running</p>
+                <div className="text-4xl font-black text-teal-600 mb-1" style={{ fontFamily: 'Playfair Display, serif' }}>18+</div>
+                <p className="text-sm text-gray-500">Programs in Mind</p>
               </div>
             </div>
           </div>
